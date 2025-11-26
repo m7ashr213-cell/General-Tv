@@ -562,7 +562,7 @@
             margin-top: 20px;
         }
 
-        /* Modal Styles */
+        /* Modal Styles - UPDATED */
         .modal {
             display: none;
             position: fixed;
@@ -584,9 +584,9 @@
 
         .modal-content {
             background-color: var(--card-color);
-            border-radius: 20px;
+            border-radius: 15px;
             width: 90%;
-            max-width: 500px;
+            max-width: 380px; /* Reduced from 500px */
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
             overflow: hidden;
             transform: scale(0.9);
@@ -599,7 +599,7 @@
         }
 
         .modal-header {
-            padding: 20px;
+            padding: 15px; /* Reduced padding */
             background: var(--gradient);
             color: white;
             text-align: center;
@@ -607,15 +607,15 @@
         }
 
         .modal-header h2 {
-            font-size: 24px;
+            font-size: 20px; /* Reduced font size */
             margin: 0;
         }
 
         .close-modal {
             position: absolute;
-            top: 15px;
-            right: 20px;
-            font-size: 24px;
+            top: 12px; /* Adjusted position */
+            right: 15px; /* Adjusted position */
+            font-size: 20px; /* Reduced font size */
             cursor: pointer;
             transition: var(--transition);
         }
@@ -625,21 +625,22 @@
         }
 
         .modal-body {
-            padding: 30px;
+            padding: 20px; /* Reduced padding */
         }
 
         .app-info {
             display: flex;
             flex-direction: column;
-            gap: 15px;
-            margin-bottom: 25px;
+            gap: 10px; /* Reduced gap */
+            margin-bottom: 20px; /* Reduced margin */
         }
 
         .info-item {
             display: flex;
             justify-content: space-between;
-            padding: 10px 0;
+            padding: 8px 0; /* Reduced padding */
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px; /* Reduced font size */
         }
 
         .info-label {
@@ -656,14 +657,14 @@
             width: 100%;
             background: var(--gradient);
             color: white;
-            padding: 15px;
-            border-radius: 10px;
+            padding: 12px; /* Reduced padding */
+            border-radius: 8px;
             text-decoration: none;
             font-weight: 700;
-            font-size: 18px;
+            font-size: 16px; /* Reduced font size */
             transition: var(--transition);
             text-align: center;
-            margin-top: 20px;
+            margin-top: 15px; /* Reduced margin */
         }
 
         .modal-download-btn:hover {
@@ -673,8 +674,8 @@
 
         .activation-code {
             text-align: center;
-            margin-top: 15px;
-            font-size: 16px;
+            margin-top: 12px; /* Reduced margin */
+            font-size: 14px; /* Reduced font size */
             color: var(--primary-color);
             font-weight: bold;
             direction: rtl;
@@ -682,8 +683,8 @@
 
         .telegram-channel {
             text-align: center;
-            margin-top: 15px;
-            font-size: 14px;
+            margin-top: 12px; /* Reduced margin */
+            font-size: 13px; /* Reduced font size */
             opacity: 0.8;
         }
 
@@ -692,103 +693,8 @@
             text-decoration: none;
         }
 
-        /* Welcome Message Styles */
-        .welcome-modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.7);
-            z-index: 1000;
-            justify-content: center;
-            align-items: center;
-            animation: fadeIn 0.3s;
-        }
-
-        .welcome-content {
-            background-color: var(--card-color);
-            border-radius: 20px;
-            width: 90%;
-            max-width: 500px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-            overflow: hidden;
-            transform: scale(0.9);
-            animation: scaleUp 0.3s forwards;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .welcome-header {
-            padding: 20px;
-            background: var(--gradient);
-            color: white;
-            text-align: center;
-            position: relative;
-        }
-
-        .welcome-header h2 {
-            font-size: 24px;
-            margin: 0;
-        }
-
-        .close-welcome {
-            position: absolute;
-            top: 15px;
-            right: 20px;
-            font-size: 24px;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-        .close-welcome:hover {
-            transform: rotate(90deg);
-        }
-
-        .welcome-body {
-            padding: 30px;
-            text-align: center;
-        }
-
-        .welcome-body p {
-            font-size: 18px;
-            margin-bottom: 25px;
-            line-height: 1.6;
-        }
-
-        .contact-links {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            margin-top: 20px;
-        }
-
-        .contact-link {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            background: var(--gradient-light);
-            padding: 12px 20px;
-            border-radius: 10px;
-            text-decoration: none;
-            color: var(--text-color);
-            transition: var(--transition);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .contact-link:hover {
-            background: var(--gradient);
-            color: white;
-            transform: translateY(-3px);
-        }
-
-        .contact-label {
-            font-weight: 600;
-            font-size: 14px;
-            margin-bottom: 5px;
-            color: var(--primary-color);
-        }
+        /* Welcome Message Styles - REMOVED */
+        /* All welcome message styles have been removed */
 
         @media (max-width: 768px) {
             .nav-container {
@@ -822,12 +728,8 @@
                 gap: 15px;
             }
             
-            .modal-content, .welcome-content {
+            .modal-content {
                 width: 95%;
-            }
-            
-            .contact-links {
-                gap: 10px;
             }
         }
 
@@ -987,36 +889,6 @@
         </div>
     </div>
 
-    <!-- Welcome Message Modal -->
-    <div class="welcome-modal" id="welcomeModal">
-        <div class="welcome-content">
-            <div class="welcome-header">
-                <h2>Welcome to iOS Store!</h2>
-                <span class="close-welcome" id="closeWelcome">&times;</span>
-            </div>
-            <div class="welcome-body">
-                <p>We're delighted to welcome you to our iOS Store! Thank you for visiting our website.</p>
-                <p>We're here to provide you with the best iOS applications and support. Feel free to contact our developer through any of the following channels:</p>
-                
-                <div class="contact-links">
-                    <div class="contact-label">Chat with the developer:</div>
-                    <a href="https://wa.me/201550425843" class="contact-link" target="_blank">
-                        <i class="fab fa-whatsapp"></i>
-                        <span>WhatsApp</span>
-                    </a>
-                    <a href="https://www.instagram.com/mhamedashrf.0" class="contact-link" target="_blank">
-                        <i class="fab fa-instagram"></i>
-                        <span>Instagram</span>
-                    </a>
-                    <a href="https://t.me/h_moh_za" class="contact-link" target="_blank">
-                        <i class="fab fa-telegram"></i>
-                        <span>Telegram</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <script>
         // Dark/Light mode toggle
         const themeToggle = document.getElementById('themeToggle');
@@ -1068,30 +940,6 @@
         };
         img.src = 'https://play-lh.googleusercontent.com/a2NHUOQTQjW2GXFR-cIV8_6igkT1Y5RAMEbVgkD95RN4OqyZlSQgD1BjduUwrv6Q1iHz';
 
-        // Image click event for welcome message
-        const appImageContainer = document.getElementById('appImageContainer');
-        const welcomeModal = document.getElementById('welcomeModal');
-        const closeWelcome = document.getElementById('closeWelcome');
-        
-        appImageContainer.addEventListener('click', () => {
-            welcomeModal.style.display = 'flex';
-            document.body.style.overflow = 'hidden';
-        });
-
-        // Close welcome modal when X is clicked
-        closeWelcome.addEventListener('click', () => {
-            welcomeModal.style.display = 'none';
-            document.body.style.overflow = 'auto';
-        });
-
-        // Close welcome modal when clicking outside
-        window.addEventListener('click', (e) => {
-            if (e.target === welcomeModal) {
-                welcomeModal.style.display = 'none';
-                document.body.style.overflow = 'auto';
-            }
-        });
-
         // Image movement effects with mouse
         document.addEventListener('mousemove', (e) => {
             const mouseX = e.clientX / window.innerWidth;
@@ -1142,14 +990,7 @@
             }
         });
 
-        // Show welcome message after page loads
-        window.addEventListener('load', () => {
-            setTimeout(() => {
-                welcomeModal.style.display = 'flex';
-                document.body.style.overflow = 'hidden';
-            }, 2000);
-        });
+        // Welcome message has been removed
     </script>
 </body>
-
 </html>
